@@ -10,6 +10,7 @@ ENTRY = (
 
 
 def main() -> None:
+    # The gate reads exactly this text: one line, UTF-8, 1-159 characters.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
